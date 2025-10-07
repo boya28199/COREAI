@@ -1,0 +1,162 @@
+{
+  "C.O.R.E. AI Design Tokens": {
+    "brand": {
+      "primary": {
+        "value": "#A3D434",
+        "type": "color"
+      },
+      "primary-hover": {
+        "value": "#8BC225",
+        "type": "color"
+      },
+      "blue": {
+        "value": "#2B4A87",
+        "type": "color"
+      },
+      "blue-dark": {
+        "value": "#1E3A5F",
+        "type": "color"
+      },
+      "gray": {
+        "value": "#4A5568",
+        "type": "color"
+      },
+      "gray-dark": {
+        "value": "#3A4757",
+        "type": "color"
+      },
+      "navy": {
+        "value": "#1A2B5A",
+        "type": "color"
+      },
+      "navy-light": {
+        "value": "#2D4A87",
+        "type": "color"
+      }
+    },
+    "semantic": {
+      "light": {
+        "background": {
+          "value": "#FFFFFF",
+          "type": "color"
+        },
+        "foreground": {
+          "value": "#030213",
+          "type": "color"
+        },
+        "card": {
+          "value": "#FFFFFF",
+          "type": "color"
+        },
+        "border": {
+          "value": "rgba(0, 0, 0, 0.1)",
+          "type": "color"
+        }
+      },
+      "dark": {
+        "background": {
+          "value": "#030213",
+          "type": "color"
+        },
+        "foreground": {
+          "value": "#FFFFFF",
+          "type": "color"
+        },
+        "card": {
+          "value": "#1A2B5A",
+          "type": "color"
+        },
+        "border": {
+          "value": "#3A4757",
+          "type": "color"
+        }
+      }
+    },
+    "typography": {
+      "font-family": {
+        "value": "Segoe UI",
+        "type": "fontFamily"
+      },
+      "size": {
+        "xs": {
+          "value": "12px",
+          "type": "fontSize"
+        },
+        "sm": {
+          "value": "14px",
+          "type": "fontSize"
+        },
+        "base": {
+          "value": "16px",
+          "type": "fontSize"
+        },
+        "lg": {
+          "value": "18px",
+          "type": "fontSize"
+        },
+        "xl": {
+          "value": "20px",
+          "type": "fontSize"
+        },
+        "2xl": {
+          "value": "24px",
+          "type": "fontSize"
+        }
+      },
+      "weight": {
+        "normal": {
+          "value": "400",
+          "type": "fontWeight"
+        },
+        "medium": {
+          "value": "500",
+          "type": "fontWeight"
+        }
+      }
+    },
+    "spacing": {
+      "xs": {
+        "value": "4px",
+        "type": "spacing"
+      },
+      "sm": {
+        "value": "8px",
+        "type": "spacing"
+      },
+      "md": {
+        "value": "16px",
+        "type": "spacing"
+      },
+      "lg": {
+        "value": "24px",
+        "type": "spacing"
+      },
+      "xl": {
+        "value": "32px",
+        "type": "spacing"
+      },
+      "2xl": {
+        "value": "48px",
+        "type": "spacing"
+      }
+    },
+    "radius": {
+      "sm": {
+        "value": "6px",
+        "type": "borderRadius"
+      },
+      "md": {
+        "value": "8px",
+        "type": "borderRadius"
+      },
+      "lg": {
+        "value": "10px",
+        "type": "borderRadius"
+      },
+      "xl": {
+        "value": "14px",
+        "type": "borderRadius"
+      }
+    }
+  }
+}
